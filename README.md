@@ -25,3 +25,6 @@ The computer I developed this for has security restrictions that prevented readi
 It can be edited manually if you really want. <br>But the settings window makes it easy to see what's going where and why.
 <br>
 And it can be pointed at any folder. <br>Even the existing Start Menu folder. <br>It's wild.
+
+I compiled with the following:
+g++.exe quicklaunchtray.cpp -o quicklaunchtray.exe -Os -s -fno-exceptions -fno-rtti -mwindows -municode -lole32
